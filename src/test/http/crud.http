@@ -1,0 +1,37 @@
+### GET ALL VEHICLES
+GET http://localhost:8080/api/v1/vehicles
+
+### GET ONE VEHICLE
+GET http://localhost:8080/api/v1/vehicles/3
+
+### GET HELLO FOR USER
+GET http://localhost:8080/api/v1/vehicles/hello/user
+
+### GET HELLO FOR ADMIN
+GET http://localhost:8080/api/v1/vehicles/hello/admin
+
+### GET HELLO FOR UNKNOWN
+GET http://localhost:8080/api/v1/vehicles/hello/unknown
+
+### CREATE ONE VEHICLE
+POST http://localhost:8080/api/v1/vehicles
+Content-Type: application/json
+
+{
+  "name": "Tesla Model S",
+  "description": "Electric car"
+}
+
+### UPDATE ONE VEHICLE
+PUT http://localhost:8080/api/v1/vehicles
+Content-Type: application/json
+
+{
+  "id": "3",
+  "name": "Tesla Cybertruck",
+  "description": "Electric pickup truck"
+}
+
+### DELETE ONE VEHICLE
+DELETE http://localhost:8080/api/v1/vehicles/3
+###

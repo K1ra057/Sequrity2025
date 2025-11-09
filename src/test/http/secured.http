@@ -1,0 +1,57 @@
+### GET ALL VEHICLES
+GET http://localhost:8080/api/v1/vehicles
+Authorization: Basic admin admin
+Accept: application/json
+
+### GET ALL VEHICLES BAD CREDENTIALS
+GET http://localhost:8080/api/v1/vehicles
+Authorization: Basic notadmin surelynotadmin
+Accept: application/json
+
+### GET ONE VEHICLE
+GET http://localhost:8080/api/v1/vehicles/3
+Authorization: Basic admin admin
+Accept: application/json
+
+### CREATE ONE VEHICLE
+POST http://localhost:8080/api/v1/vehicles
+Authorization: Basic admin admin
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "Tesla Cybertruck",
+  "description": "Electric pickup truc"
+}
+
+### UPDATE ONE VEHICLE
+PUT http://localhost:8080/api/v1/vehicles
+Authorization: Basic admin admin
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": "3",
+  "name": "Tesla Cybertruck",
+  "description": "Electric pickup truck"
+}
+
+### DELETE ONE VEHICLE
+DELETE http://localhost:8080/api/v1/vehicles/3
+Authorization: Basic admin admin
+Accept: application/json
+
+### GET HELLO FOR USER
+GET http://localhost:8080/api/v1/vehicles/hello/user
+Authorization: Basic admin admin
+Accept: application/json
+
+### GET HELLO FOR ADMIN
+GET http://localhost:8080/api/v1/vehicles/hello/admin
+Authorization: Basic admin admin
+Accept: application/json
+
+### GET HELLO FOR UNKNOWN
+GET http://localhost:8080/api/v1/vehicles/hello/unknown
+Authorization: Basic admin admin
+Accept: application/json
